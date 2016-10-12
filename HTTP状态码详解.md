@@ -1,5 +1,6 @@
-#  HTTP状态吗详解
-<table class="toolTable table" width="100%" cellspacing="0" cellpadding="0">
+#  HTTP状态码详解
+
+<table  width="100%" cellspacing="0" cellpadding="0">
 	<tbody><tr>
 		<th class="separateColor" width="60px;">状态码</th>
 		<th>含义</th>
